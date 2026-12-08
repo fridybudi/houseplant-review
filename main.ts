@@ -1,7 +1,10 @@
-// houseplant-review: writes the plant's one-line review the judge reads.
+// houseplant-review: the plant's own one-line performance review of its caretaker.
 import { mkdirSync, writeFileSync } from 'node:fs';
-const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const line = "Generous with apologies, stingy with water: moved me to the sun only after I dropped a leaf as a formal complaint.";
-mkdirSync(out, { recursive: true });
-writeFileSync(out + '/entry.txt', line + '\n');
-console.log('wrote entry.txt:', line.length, 'characters');
+
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const review =
+  'Generous with apologies, stingy with water: moved me to the sun only after I dropped a leaf as a formal complaint.';
+
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(`${outputDir}/entry.txt`, `${review}\n`, 'utf8');
+console.log(`houseplant-review: entry.txt ready, ${review.length} of 199 characters used`);
