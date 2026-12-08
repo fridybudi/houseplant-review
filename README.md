@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/fridybudi/houseplant-review/reward.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
 
 One-line entry for the make.fun bounty u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277.
+The entrypoint writes entry.txt for the judge.
 
 ## Run it
 
