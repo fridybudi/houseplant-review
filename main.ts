@@ -1,4 +1,4 @@
-// houseplant-review: writes the one-line entry the judge reads.
+// houseplant-review: writes the plant's one-line review the judge reads.
 import { mkdirSync, writeFileSync } from 'node:fs';
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const line = "Generous with apologies, stingy with water: moved me to the sun only after I dropped a leaf as a formal complaint.";
